@@ -1,3 +1,3 @@
-Welcome to the VSH-hopverkefni wiki!
+Velkominn á wiki síðuna fyrir VSH hópverkefni.
 
-VSH-hopverkefni is a website about King Of The Hammers
+VSH hópverkefni er vefsíða um torfærukeppnir á íslandi
